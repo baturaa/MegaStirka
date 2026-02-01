@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MegaStirka - Прачечная самообслуживания</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="images\logo.jpg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+</head>
+<body>
+  <!-- Первый экран -->
+  <header id="hero"class="hero">
+    <div class="overlay"></div>
+    <div class="content">
+      <h1>Прачечная самообслуживания <br><span>MegaStirka</span></h1>
+      <p class="subtitle">Очистите свой мир</p>
+      <p class="description">
+        Просторная и современная прачечная самообслуживания!<br>
+        Современное оборудование, безопасные средства и быстрый сервис обеспечат вас свежей, чистой и приятно пахнущей одеждой.
+      </p>
+      <a href="LearnMore.html" class="btn">УЗНАТЬ БОЛЬШЕ</a>
+    </div>
+  </header>
+
+  <!-- Блок "О компании" -->
+  <section id="about" class="about">
+    <div class="about-container">
+      <div class="about-text">
+        <h2>О нашей компании</h2>
+        <p>
+          Наша прачечная - это место, где вы можете легко и удобно стирать свою одежду и текстиль. 
+          Мы создали этот уголок чистоты и уюта, чтобы вы могли наслаждаться своим временем, 
+          пока ваша одежда проходит через процесс стирки. 
+          Наша команда профессионалов по уборке следит за тем, 
+          чтобы каждая машина была тщательно очищена после каждого использования, 
+          обеспечивая максимальный уровень гигиеничности.
+        </p>
+      </div>
+      <div class="about-gallery">
+        <img src="images/AboutCompanyImageN1.jpeg" alt="Стиральные машины" height="300px" width="300px">
+        <img src="images/AboutCompanyImageN2.jpeg" alt="Стиральные машины" height="300px" width="300px">
+        <img src="images/AboutCompanyImageN3.jpeg" alt="До и после стирки" height="300px" width="300px">
+        <img src="images/AboutCompanyImageN4.jpeg" alt="Плюшевый медведь" height="300px" width="300px">
+      </div>
+    </div>
+  </section>
+
+
+<!-- Блок "Наши услуги" -->
+<section id="services" class="services">
+  <div class="services-container">
+    <h2>Наши услуги</h2>
+    <div class="services-grid">
+
+      <!-- Стиральные и сушильные машины -->
+      <div class="service-card">
+        <div class="service-icon">
+          <svg 
+            xmlns="http://www.w3.org/2000/svg" 
+            width="40" height="40" 
+            viewBox="0 0 480 480"
+          >
+            <g>
+              <path fill="#FFA500" d="M240,96c-83.947,0-152,68.053-152,152c0.093,83.909,68.091,151.907,152,152c83.947,0,152-68.053,152-152
+                S323.947,96,240,96z M240,384c-75.111,0-136-60.889-136-136c0.084-75.076,60.924-135.916,136-136c75.111,0,136,60.889,136,136
+                S315.111,384,240,384z"/>
+              <path fill="#FFA500" d="M240,136c-61.856,0-112,50.144-112,112c0.066,61.828,50.172,111.934,112,112c61.856,0,112-50.144,112-112
+                S301.856,136,240,136z M240,344c-53.019,0-96-42.981-96-96c0.057-52.996,43.004-95.943,96-96c53.019,0,96,42.981,96,96
+                S293.019,344,240,344z"/>
+              <path fill="#FFA500" d="M56,0v80v400h368V0H56z M408,464H72v-32h336V464z M408,416H72V80h336V416z M408,64H72V16h336V64z"/>
+              <rect x="104" y="32" width="16" height="16" fill="#FFA500"/>
+              <circle cx="152" cy="40" r="8" fill="#FFA500"/>
+              <circle cx="192" cy="40" r="8" fill="#FFA500"/>
+              <rect x="288" y="32" width="104" height="16" fill="#FFA500"/>
+            </g>
+          </svg>
+        </div>
+        <h3>Эффективные Стиральные и Сушильные Машины</h3>
+        <p>
+          Наши современные стиральные и сушильные машины оборудованы последними технологиями, обеспечивая качественное и быстрое стирание ваших вещей. 
+          Ваша одежда будет в безопасности и вернется свежей и чистой.
+        </p>
+      </div>
+
+      <!-- Утюжка -->
+      <div class="service-card">
+        <div class="service-icon">
+          <svg 
+            width="40" 
+            height="40" 
+            viewBox="0 -48 512.00028 512" 
+            xmlns="http://www.w3.org/2000/svg">
+            <path 
+              d="m511.664062 349.65625-21.976562-206.582031c-4.183594-39.347657-22.695312-75.585938-52.117188-102.042969-29.421874-26.460938-67.417968-41.03125-106.988281-41.03125h-225.582031v40h225.582031c61.523438 0 112.820313 46.132812 119.332031 107.308594l1.878907 17.695312h-194.789063c-111.957031 0-175.082031 55.945313-208.324218 102.878906-36.78125 51.929688-48.679688 108.742188-48.679688 128.121094v20h452c16.992188 0 33.253906-7.246094 44.617188-19.878906 11.359374-12.636719 16.84375-29.570312 15.046874-46.46875zm-44.792968 19.722656c-3.839844 4.273438-9.121094 6.625-14.871094 6.625h-408.855469c4.667969-20.40625 15.445313-52.910156 38.175781-85.003906 40.417969-57.0625 99.527344-85.996094 175.683594-85.996094h199.046875l15.835938 148.882813c.609375 5.714843-1.171875 11.21875-5.015625 15.492187zm-234.867188-78.375c0 11.046875-8.957031 20-20 20-11.046875 0-20-8.953125-20-20s8.953125-20 20-20c11.042969 0 20 8.953125 20 20zm70 0c0 11.046875-8.953125 20-20 20s-20-8.953125-20-20 8.953125-20 20-20 20 8.953125 20 20zm70 0c0 11.046875-8.953125 20-20 20s-20-8.953125-20-20 8.953125-20 20-20 20 8.953125 20 20zm0 0" 
+              fill="#FFA500"
+            />
+          </svg>
+        </div>
+        <h3>Утюжка</h3>
+        <p>
+          Мы предлагаем услуги утюжки. Наши опытные работники обеспечат вашей одежде и текстилю идеальный вид, чтобы вы выглядели наилучшим образом.
+        </p>
+      </div>
+
+      <!-- Остальные услуги -->
+      <div class="service-card">
+        <i class="fas fa-smile-beam service-icon" style="color:#FFA500;"></i>
+        <h3>Процесс без лишних хлопот</h3>
+        <p>
+          Мы делаем стирку простой и беззаботной. Просто приносите одежду, загружайте её в машину — и современная технология сделает всё за вас.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-headset service-icon" style="color:#FFA500;"></i>
+        <h3>Помощь и Поддержка</h3>
+        <p>
+          Наши вежливые и опытные сотрудники всегда готовы помочь вам разобраться с любыми аспектами стирки.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-box-open service-icon" style="color:#FFA500;"></i>
+        <h3>Дополнительные удобства</h3>
+        <p>
+          ✔ Упаковка белья <br>
+          ✔ Выдача вещей в кратчайшие сроки — мы ценим ваше время и гарантируем быструю выдачу чистой одежды.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-truck service-icon" style="color:#FFA500;"></i>
+        <h3>Доставка по городу</h3>
+        <p>
+          Мы доставим вашу чистую одежду в любую точку города — надёжно и своевременно.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Наши преимущества -->
+<section class="advantages" id="advantages">
+  <div class="container">
+    <h2 class="section-title">Наши преимущества</h2>
+    <div class="advantages-grid">
+      
+      <!-- Качество услуг -->
+      <div class="advantage-item">
+        <div class="advantage-icon">
+          <!-- Icon: Program Settings -->
+          <svg width="40" height="40" fill="#FFA500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm0-6a2 2 0 0 1 2 2v1.09a7.96 7.96 0 0 1 3.45 1.42l.77-.77a2 2 0 1 1 2.83 2.83l-.77.77A7.96 7.96 0 0 1 21.91 12H23a2 2 0 1 1 0 4h-1.09a7.96 7.96 0 0 1-1.42 3.45l.77.77a2 2 0 0 1-2.83 2.83l-.77-.77A7.96 7.96 0 0 1 14 21.91V23a2 2 0 0 1-4 0v-1.09a7.96 7.96 0 0 1-3.45-1.42l-.77.77a2 2 0 1 1-2.83-2.83l.77-.77A7.96 7.96 0 0 1 2.09 16H1a2 2 0 1 1 0-4h1.09a7.96 7.96 0 0 1 1.42-3.45l-.77-.77a2 2 0 1 1 2.83-2.83l.77.77A7.96 7.96 0 0 1 10 4.09V3a2 2 0 0 1 2-2Z"/>
+          </svg>
+        </div>
+        <div class="advantage-content">
+          <h3>Качество услуг</h3>
+          <p><b>Широкий выбор программ</b>, подходящий для каждого типа белья.</p>
+        </div>
+      </div>
+
+      <!-- Профессиональное оборудование -->
+      <div class="advantage-item">
+        <div class="advantage-icon">
+          <!-- Icon: Washing Machine -->
+          <svg width="40" height="40" fill="#FFA500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M18 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2ZM6 0h12a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4Zm6 8a6 6 0 1 0 0 12 6 6 0 0 0 0-12Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Zm5-6h2v2h-2V4ZM15 4h2v2h-2V4Z"/>
+          </svg>
+        </div>
+        <div class="advantage-content">
+          <h3>Профессиональное оборудование</h3>
+          <p>Современное <b>прачечное оборудование</b> от лучших производителей гарантирует идеальный результат.</p>
+        </div>
+      </div>
+
+      <!-- Доступные цены -->
+      <div class="advantage-item">
+        <div class="advantage-icon">
+          <!-- Icon: Price Tag -->
+          <svg width="40" height="40" fill="#FFA500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M20.59 13.41 11 3.83V2h-2v3H2v6h3.83l9.58 9.59a2 2 0 0 0 2.83 0l2.35-2.35a2 2 0 0 0 0-2.83ZM5.41 10H4V6h5V5.41l8.59 8.59-1.42 1.41L5.41 10Zm13.18 7.76-2.35 2.35a4 4 0 0 1-5.66 0L2.59 12.41 3.17 11H7v-2H3.17l.42-.41L11.59 3.59a2 2 0 0 1 2.83 0l7.17 7.17a2 2 0 0 1 0 2.83l-2.35 2.35a2 2 0 0 1-2.83 0Z"/>
+          </svg>
+        </div>
+        <div class="advantage-content">
+          <h3>Доступные цены</h3>
+          <p><b>Наша ценовая политика</b> делает услуги прачечной доступной для любого бюджета.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- отзывы -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <h2 class="section-title">Отзывы клиентов</h2>
+    <div class="testimonials-grid">
+
+      <div class="testimonial-item">
+        <div class="testimonial-icon">
+          <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="User" />
+        </div>
+        <p class="testimonial-text">
+          «Был в командировке в Алматы и два раза воспользовался услугами "Мега Стирки".<br>
+          1. Очень удобная локация, легко найти.<br>
+          2. Вежливый, предусмотрительный персонал.<br>
+          3. Отстиранное аккуратно укладывается в пакеты.<br>
+          4. Качество стирки отличное.<br>
+          Рекомендую, уверен не пожалеете! Ставлю твёрдую пять!»
+        </p>
+        <div class="testimonial-author">— Hayato Matsumoto <span class="source">2ГИС</span></div>
+      </div>
+
+      <div class="testimonial-item">
+        <div class="testimonial-icon">
+          <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="User" />
+        </div>
+        <p class="testimonial-text">
+          «Здесь работают очень приятные люди. Всегда стираю вещи в этом месте, когда приезжаю в Алматы.»
+        </p>
+        <div class="testimonial-author">— Ilia Gorin <span class="source">2ГИС</span></div>
+      </div>
+
+      <div class="testimonial-item">
+        <div class="testimonial-icon">
+          <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="User" />
+        </div>
+        <p class="testimonial-text">
+          «Пуховик отстирали и просушили хорошо, и дешевле чем в химчистках»
+        </p>
+        <div class="testimonial-author">— Jan Ko <span class="source">2ГИС</span></div>
+      </div>
+
+      <div class="testimonial-item">
+        <div class="testimonial-icon">
+          <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="User" />
+        </div>
+        <p class="testimonial-text">
+          «Отличная прачечная, прекрасное качество! Рекомендую всем, кто хочет идеальный сервис! Лучшая прачечная из всех, где удалось побывать в разных странах. 🌸»
+        </p>
+        <div class="testimonial-author">— Irina Rosenberg <span class="source">2ГИС</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Контакты -->
+<section class="contacts" id="contacts">
+  <div class="container">
+    <h2 class="section-title">НАШИ КОНТАКТЫ</h2>
+
+    <div class="contact-block">
+      <p><strong>Адрес:</strong> Алматы, проспект Жибек Жолы 50В, ТЦ "Квартал", 1 этаж</p>
+      <p><strong>Телефон:</strong> <a href="tel:+77470757791" class="no-link">+7 747 075 77 91</a></p>
+      <p><strong>Email:</strong> <a href="mailto:laundryinalmaty@gmail.com" class="no-link">laundryinalmaty@gmail.com</a></p>
+    </div>
+
+    <div class="schedule">
+      <h3>График работы:</h3>
+      <ul>
+        <li><strong>Пн:</strong> 10:00 - 20:00</li>
+        <li><strong>Вт:</strong> 10:00 - 20:00</li>
+        <li><strong>Чт:</strong> 10:00 - 20:00</li>
+        <li><strong>Пт:</strong> 10:00 - 20:00</li>
+        <li><strong>Сб:</strong> 10:00 - 20:00</li>
+        <li><strong>Вс:</strong> 10:00 - 20:00</li>
+      </ul>
+      <p class="san-day">Среда — санитарный день</p>
+    </div>
+
+    <div class="socials">
+      <p>Мы в социальных сетях:</p>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/mega_stirka_almaty/"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/77470757791?text=Здравствуйте!%20Хочу%20узнать%20подробнее%20об%20услугах"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- footer -->
+<footer class="footer">
+  <div class="container footer-container">
+    <!-- Колонка 1 -->
+    <div class="footer-col">
+      <h3 class="footer-logo">Мега Стирка</h3>
+      <p>Прачечная самообслуживания в Алматы.<br>
+      Чистота и качество для вашего комфорта!</p>
+    </div>
+
+    <!-- Колонка 2 -->
+    <div class="footer-col">
+      <h4>Быстрые ссылки</h4>
+      <ul>
+        <li><a href="#hero">MegaStirka</a></li>
+        <li><a href="#services">Наши услуги</a></li>
+        <li><a href="#advantages">Наши преимущества</a></li>
+        <li><a href="#testimonials">Отзывы</a></li>
+      </ul>
+    </div>
+    <!-- Колонка 3 -->
+ <div class="footer-col">
+      <ul>
+       <br><li><a href="#contacts">Контакты</a></li>
+        <li><a href="LearnMore.html#faq">FAQ</a></li>
+        <li><a href="LearnMore.html#pricing">Стоимость</a></li>
+        <li><a href="LearnMore.html#map-section">Карта</a></li>
+      </ul>
+    </div>
+        
+    <!-- Колонка 4 -->
+    <div class="footer-col">
+      <h4>Мы в соцсетях</h4>
+      <div class="footer-socials">
+        <a href="https://wa.me/77470757791?text=Здравствуйте!%20Хочу%20узнать%20подробнее%20об%20услугах." target="_blank">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://www.instagram.com/mega_stirka_almaty/" target="_blank">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Мега Стирка Алматы. Все права защищены.</p>
+  </div>
+</footer>
+
+
+</body>
+</html>
