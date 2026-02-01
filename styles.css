@@ -509,10 +509,6 @@ h1 span {
 }
 
 
-/* ---------- MOBILE VERSION ---------- */
-
-
-
 
 @media (max-width: 768px) {
   h1 {
@@ -550,7 +546,7 @@ h1 span {
   }
 }
 
-/* десктоп */
+
 @media (min-width: 1024px) {
   .advantages-grid {
     grid-template-columns: repeat(3, 1fr);

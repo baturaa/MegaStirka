@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
-/* Общие стили */
 body {
   margin: 0;
   font-family: 'Montserrat', sans-serif;
@@ -7,7 +6,7 @@ body {
   color: #000;
 }
 
-/* Секция hero */
+/*hero */
 .hero {
   min-height: 80vh;
   display: flex;
@@ -39,7 +38,6 @@ body {
   }
 }
 
-/* Стрелка */
 .arrow {
   margin-top: 40px;
   font-size: 36px;
@@ -53,7 +51,7 @@ body {
   50% { transform: translateY(10px); }
 }
 
-/* Секция FAQ */
+/* FAQ */
 .faq {
   padding: 60px 20px;
   background: #f9f9f9;
@@ -347,9 +345,7 @@ body {
   border-top: 1px solid #333;
 }
 
-/* === АДАПТИВНОСТЬ === */
 
-/* Планшеты */
 @media (max-width: 1024px) {
   .hero-title {
     font-size: 42px;
@@ -370,7 +366,7 @@ body {
   }
 }
 
-/* Смартфоны */
+
 @media (max-width: 768px) {
   .hero {
     min-height: 70vh;
@@ -410,7 +406,6 @@ body {
   }
 }
 
-/* Очень маленькие экраны (например, iPhone SE) */
 @media (max-width: 480px) {
   .hero-title {
     font-size: 24px;
